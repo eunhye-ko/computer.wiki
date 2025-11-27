@@ -2,7 +2,7 @@
 > 
 * 주제 : 세 종류의 책을 촬영한 이미지를 기반으로, AI가 각 책을 자동으로 구분하는 이미지 분류 모델 개발 프로젝트
 * 대상 : 서로 다른 책 3권 (달러구트 꿈 백화점 2, 데미안, 산업보안학 )
-* 촬영 설명: 책의 앞,뒷면을 각 30장씩 촬영, 옆면은 다양한 각도 (360도)로 10초간 촬영했다.![alt](url)
+* 촬영 설명: 책의 앞,뒷면을 각 30장씩 촬영, 옆면은 다양한 각도 (360도)로 10초간 촬영했다.
 ***
 
 # 개념요약(url)
@@ -13,7 +13,7 @@
 > 지도 학습을 하려면 AI에게 보여줄 정답, 즉 '레이블'이 필요하다. 그 정답을 달아주는 작업이 바로 데이터 라벨링입니다.
 이번 프로젝트를 예시로 들자면 (책 1 사진) -> (책 1 클래스 ), (책 2 사진) -> (책 2 클래스 ), (책 3 사진) -> (책 3 클래스) 로 적용된다. 이 과정이 정확해야 모델이 올바르게 학습할 수 있기 때문에, 최대한 다양한 각도의 사진을 고르게 촬영했다.
 
-![alt](url)<img width="630" height="741" alt="image" src="https://github.com/user-attachments/assets/ea474c31-40c0-440e-9062-7be41cafaea3" />
+!(url)<img width="630" height="741" alt="image" src="https://github.com/user-attachments/assets/ea474c31-40c0-440e-9062-7be41cafaea3" />
 
 ## 3. 텐서플로우 모델
 >  텐서플로우는 구글에서 만든, AI 모델을 만들 때 사용하는 일종의 도구이다. AI에서는 모든 데이터(숫자, 이미지, 소리)를 텐서라는 특별한 형태로 표현한다.
@@ -32,19 +32,19 @@
 앞면, 뒷면: 각 책의 앞,뒤 표지를 30장씩 촬영하였다. 촬영 시 각도와 약간의 거리 변화를 주어 동일한 패턴만 학습하지 않도록 구성하였다.
 옆면(측면): 옆면은 책을 손에 들고 10초동안 360도로 천천히 회전 시키며 다양한 각도의 사진을 기록하였다. 이 과정은 모델이 책의 전체적인 형태를 학습하도록 하기 위함이다.
 이러한 데이터를 클래스 3개로 분리하여 Teachable Machine에 업로드함으로써 지도 학습에 필요한 라벨링이 동시에 이루어졌다.
-![alt](url)<img width="839" height="631" alt="image" src="https://github.com/user-attachments/assets/1def28b5-0f14-42c6-9849-4fe8d3420c6a" />
+!(url)<img width="839" height="631" alt="image" src="https://github.com/user-attachments/assets/1def28b5-0f14-42c6-9849-4fe8d3420c6a" />
 
 ## 최종 모델의 TEST[text](url)
 ### 성공
-![alt](url)<img width="333" height="625" alt="image" src="https://github.com/user-attachments/assets/b66d57bc-ee15-4eb5-851d-32d8fa8ce088" />
-![alt](url)<img width="356" height="564" alt="image" src="https://github.com/user-attachments/assets/c28c3155-6350-43b7-842e-a3d8908340a8" />
-![alt](url)<img width="280" height="596" alt="image" src="https://github.com/user-attachments/assets/9f0838bf-9a42-4c03-802b-8f5547ba3cd4" />
+!(url)<img width="333" height="625" alt="image" src="https://github.com/user-attachments/assets/b66d57bc-ee15-4eb5-851d-32d8fa8ce088" />
+!(url)<img width="356" height="564" alt="image" src="https://github.com/user-attachments/assets/c28c3155-6350-43b7-842e-a3d8908340a8" />
+!(url)<img width="280" height="596" alt="image" src="https://github.com/user-attachments/assets/9f0838bf-9a42-4c03-802b-8f5547ba3cd4" />
 * 테스트 결과 책을 가까운 거리(근거리)에서 웹캠에 가져갔을 때 모델이 책의 특징을 명확하게 인식하여 높은 정확도로 분류하였다.
 특히 앞면과 뒷면의 패턴이 뚜렷한 경우 정확도가 95~100%까지 높게 나타났다.
 ### 실패
-![alt](url)<img width="287" height="663" alt="image" src="https://github.com/user-attachments/assets/3f9f2342-4a1d-4458-8083-87fc5f32f30b" />
-![alt](url)<img width="332" height="585" alt="image" src="https://github.com/user-attachments/assets/8f175c9d-3817-48a2-88ef-735dbedbb58f" />
-![alt](url)<img width="334" height="553" alt="image" src="https://github.com/user-attachments/assets/3c235fe4-2731-44eb-b3af-de3b03fe6977" />
+(url)<img width="287" height="663" alt="image" src="https://github.com/user-attachments/assets/3f9f2342-4a1d-4458-8083-87fc5f32f30b" />
+(url)<img width="332" height="585" alt="image" src="https://github.com/user-attachments/assets/8f175c9d-3817-48a2-88ef-735dbedbb58f" />
+(url)<img width="334" height="553" alt="image" src="https://github.com/user-attachments/assets/3c235fe4-2731-44eb-b3af-de3b03fe6977" />
 * 책을 멀리서 촬영하거나 전체가 작게 보일 경우 정확도가 급격히 낮아졌다.
 이는 학습 데이터가 대부분 근거리에서 촬영된 이미지로 구성되어 있어, 모델이 멀리 있는 책의 형태적 특징을 충분히 학습하지 못한 데에 따른 결과이다. 또한 책의 각도 변화가 충분히 반영되지 않았고, 특히 측면 이미지는 멀리서 볼 경우 각 책의 차이를 구분하기 어려워 정확도가 크게 떨어졌다. 더불어 촬영 시 배경을 단순한 벽처럼 통일된 환경에서 진행해야 하지만 이를 충분히 고려하지 못해, 배경 요소가 모델의 판단을 방해한 점도 실패 원인 중 하나로 작용하였다.
 
