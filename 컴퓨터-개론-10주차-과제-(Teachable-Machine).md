@@ -49,4 +49,4 @@
 이는 학습 데이터가 대부분 근거리 사진으로 구성되어 있기 때문에, 모델이 멀리 있는 책의 형태를 충분히 학습하지 못한 것이 원인이다.
 또한 책의 각도와 특히 측면 이미지의 경우 멀리서 볼 때 다른 책과의 구분이 어려워 정확도가 현저히 떨어졌다.
 # 최종 웹 배포
-[https://teachablemachine.withgoogle.com/models/epu8mml6Y/](url)
+[책 이미지 분류가 가능한 AI ](https://teachablemachine.withgoogle.com/models/epu8mml6Y/)
